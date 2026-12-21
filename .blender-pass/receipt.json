@@ -1,0 +1,26 @@
+{
+  "blender": "5.3.1",
+  "inputs": {
+    ".blender-pass/manifest.json": "0bff9b63cadf105bace511fb8e1fac2b60ad87fef40d0b76d0f3bd0b8c553621",
+    "assets/scene-review/Sora.blend": "3a554f0cfa26b89853073f65b301611564e2cab029e95bc176635deabc1a6697",
+    "assets/scene-review/Sora.glb": "26a2cf6ef1a1bee4bc3902702125bf44804f0308d8ea8625b7cebfea45b8be3b",
+    "assets/scene-review/Sora.js": "7c9154561905efdf1c41d5eacb469202ee904eb02447593fea0b8e11ac083a8b",
+    "js/app.js": "024e59d26542f25734c5538f5f05e3f8b19e248fbe4aac401ff7c24a7a2baa0b",
+    "js/models.js": "383a15da57da3ce14d9f720524da6be2994c99a85bae21e83ce340e45ac7744f",
+    "js/photo.js": "f26067d62a45aad9feed6279669f0818cad9025fe01316f18fc60cccb6d03fde",
+    "js/viewer.js": "c60ea4f86c29e7fdba9aafc7859198fac5bf7b23e13284a672ba2fde22c1ecc0"
+  },
+  "opened": {
+    "assets/scene-review/Sora.blend": {
+      "mesh_objects": 3,
+      "triangles": 1580,
+      "vertices": 846
+    },
+    "assets/scene-review/Sora.glb": {
+      "mesh_objects": 3,
+      "triangles": 1580,
+      "vertices": 1066
+    }
+  },
+  "schema": 1
+}

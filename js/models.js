@@ -1,5 +1,6 @@
 // Procedural textures and furniture models (three.js). Origin = floor centre, front = +z.
 import * as THREE from 'three';
+import { makeSora } from '../assets/scene-review/Sora.js';
 import { hexToRgb, rgbToHex, mix } from './geom.js';
 
 function rng(seed) {
@@ -375,9 +376,20 @@ export function buildItem(it, pal) {
       break;
     }
     case 'floorLamp': {
-      cyl(g, 'metal', '#2a2b2e', 0.14, 0.16, 0.03, 0, 0, 0, 20);
-      cyl(g, 'metal', '#2a2b2e', 0.012, 0.012, h - 0.35, 0, 0.03, 0, 8);
-      cyl(g, 'light', '#f1e7d3', 0.13, 0.19, 0.3, 0, h - 0.32, 0, 24, { emissive: '#ffdca8' });
+      const lamp = makeSora(THREE);
+      // Keep the footprint parametric and expose each finish to the day/night material pass.
+      lamp.scale.set(w / 0.35, h / 1.6, d / 0.35);
+      for (const piece of lamp.children) {
+        const material = piece.material;
+        const luminous = material.name === 'Sun' || material.name === 'Linen';
+        piece.userData = {
+          kind: luminous ? 'light' : material.name === 'Oak' ? 'wood' : 'metal',
+          baseColor: '#' + material.color.getHexString(),
+          tex: null,
+          emissive: luminous ? '#ffdca8' : null
+        };
+      }
+      g.add(lamp);
       break;
     }
     case 'lantern': {

@@ -1,6 +1,6 @@
 // Ruang service worker: makes the installed app work offline.
 // Bump VERSION when shipping so phones fetch the new files.
-const VERSION = 'ruang-1.3.0';
+const VERSION = 'ruang-1.3.0-art1';
 const PRECACHE = [
   "./",
   "index.html",
@@ -15,6 +15,7 @@ const PRECACHE = [
   "js/geom.js",
   "js/i18n.js",
   "js/models.js",
+  "assets/scene-review/Sora.js",
   "js/photo.js",
   "js/viewer.js",
   "js/i18n/en.js",
