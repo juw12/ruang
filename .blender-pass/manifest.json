@@ -1,0 +1,19 @@
+{
+  "imports": [],
+  "scenes": [
+    {
+      "products": [
+        "assets/scene-review/Sora.js",
+        "assets/scene-review/Sora.glb"
+      ],
+      "source": "assets/scene-review/Sora.blend"
+    }
+  ],
+  "version": 1,
+  "watch": [
+    "js/app.js",
+    "js/models.js",
+    "js/photo.js",
+    "js/viewer.js"
+  ]
+}
